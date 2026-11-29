@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-ui-theme>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Chat with netfyr on Libera.Chat IRC and CNCF Slack.">
+    <meta name="theme-color" content="#faf8f4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#211c19" media="(prefers-color-scheme: dark)">
+    <script>
+      try {
+        const mode = localStorage.getItem('netfyr-theme');
+        if (mode === 'light' || mode === 'dark') {
+          document.documentElement.dataset.uiMode = mode;
+          document.querySelectorAll('meta[name="theme-color"]').forEach(meta => {
+            meta.content = mode === 'dark' ? '#211c19' : '#faf8f4';
+          });
+        }
+      } catch {}
+    </script>
+    <title>Community | netfyr</title>
+    <link rel="canonical" href="https://netfyr.io/community/">
+    <link rel="icon" href="../assets/netfyr-mark-orange.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../ui/theme.css">
+    <script type="module" src="../theme.js"></script>
+  </head>
+  <body class="landing community">
+    <button class="ui-theme-toggle" type="button" data-ui-theme-toggle aria-label="Switch theme" hidden>
+      <svg data-ui-theme-icon="light" viewBox="0 0 24 24" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      <svg data-ui-theme-icon="dark" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M20 14a8.5 8.5 0 0 1-10-10A8.5 8.5 0 1 0 20 14Z"/></svg>
+    </button>
+    <main>
+      <a class="brand brand-mark" href="../" aria-label="netfyr home">
+        <img src="../assets/netfyr-mark-orange.svg" width="96" height="96" alt="">
+      </a>
+      <h1>Community</h1>
+      <ul class="community-channels" role="list">
+        <li>
+          <a href="https://web.libera.chat/#netfyr">#netfyr on Libera.Chat IRC</a>
+          <span>For IRC clients, connect to <code>irc.libera.chat:6697</code> with TLS.</span>
+        </li>
+        <li>
+          <a href="https://slack.com/app_redirect?channel=netfyr&amp;team=T08PSQ7BQ">#netfyr on CNCF Slack</a>
+          <span>Sign in to <code>cloud-native</code> or <a href="https://slack.cncf.io/">get a workspace invite</a>.</span>
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
