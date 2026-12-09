@@ -17,3 +17,8 @@ publishes `public/` on pushes to `main`.
 `public/ui/` copies the theme control from `netfyr-design/web/src/`;
 `public/brand/` copies its flame modules and SVG.js dependencies. Update copied
 files together with their licenses.
+
+## License
+
+Project-owned website code is licensed under Apache-2.0. Fonts, third-party
+software and reserved artwork have separate terms; see [NOTICE](NOTICE).
